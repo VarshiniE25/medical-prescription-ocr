@@ -1,0 +1,38 @@
+SAMPLE PRESCRIPTION — For Testing MedScript AI
+================================================
+
+Dr. Priya Sharma, MD
+Reg. No: MCI-98765
+City Health Clinic, 42 Park Road, Chennai – 600001
+Tel: +91 44 2234 5678
+
+Date: 12/03/2024
+
+Patient Name: Rajesh Kumar
+Age: 52 Years     Gender: Male
+Address: 18, Anna Nagar, Chennai
+
+Chief Complaints / Symptoms:
+- Persistent hypertension (BP: 160/100 mmHg)
+- Mild dizziness
+- Fatigue
+
+Investigations: Fasting Blood Sugar – 118 mg/dL (borderline)
+
+Rx:
+1. Tab. Amlodipine 5mg — Once daily (morning)
+2. Tab. Metoprolol Succinate 50mg — Twice daily (morning & night)
+3. Tab. Aspirin 75mg — Once daily (after meals)
+4. Cap. Omega-3 1000mg — Once daily (with dinner)
+
+Instructions:
+- Avoid high-sodium diet
+- Monitor BP at home twice daily
+- 30 minutes brisk walk daily
+- Avoid alcohol and smoking
+
+Next Visit: After 2 weeks or earlier if BP > 170/105
+
+Signature: Dr. Priya Sharma
+================================================
+NOTE: This is a SAMPLE file. Use as reference for expected OCR output format.

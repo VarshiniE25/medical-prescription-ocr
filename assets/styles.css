@@ -1,0 +1,296 @@
+/* ============================================================
+   MedScript AI — Healthcare Dashboard Stylesheet
+   ============================================================ */
+
+/* ── Google Font ──────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Global resets ───────────────────────────────────────── */
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* ── App background ──────────────────────────────────────── */
+.stApp {
+    background: linear-gradient(135deg, #f0f4ff 0%, #fafbff 50%, #f0f8f4 100%);
+    min-height: 100vh;
+}
+
+/* ── Header container ────────────────────────────────────── */
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    background: linear-gradient(120deg, #1a3c6e 0%, #2980b9 60%, #27ae60 100%);
+    border-radius: 16px;
+    padding: 1.6rem 2rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 32px rgba(26, 60, 110, 0.18);
+}
+
+.header-icon {
+    font-size: 3rem;
+    line-height: 1;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.header-title {
+    color: #ffffff !important;
+    font-size: 2.4rem !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.header-subtitle {
+    color: rgba(255,255,255,0.85) !important;
+    font-size: 1rem !important;
+    margin: 0.2rem 0 0 0 !important;
+    font-weight: 400;
+}
+
+/* ── Primary button ──────────────────────────────────────── */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #1a3c6e, #2980b9) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.7rem 2rem !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    letter-spacing: 0.3px;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 15px rgba(41, 128, 185, 0.35) !important;
+}
+
+.stButton > button[kind="primary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(41, 128, 185, 0.5) !important;
+}
+
+/* ── Download button ─────────────────────────────────────── */
+.stDownloadButton > button {
+    background: linear-gradient(135deg, #27ae60, #2ecc71) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.35) !important;
+}
+
+.stDownloadButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.5) !important;
+}
+
+/* ── Metric cards ────────────────────────────────────────── */
+[data-testid="metric-container"] {
+    background: #ffffff;
+    border: 1px solid #e8f0fe;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 2px 12px rgba(26, 60, 110, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+[data-testid="metric-container"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(26, 60, 110, 0.12);
+}
+
+[data-testid="stMetricLabel"] {
+    font-weight: 600 !important;
+    color: #1a3c6e !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #2980b9 !important;
+    font-weight: 700 !important;
+}
+
+/* ── Tabs ────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.5rem;
+    background: transparent;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: #e8f0fe;
+    border-radius: 10px 10px 0 0;
+    padding: 0.6rem 1.4rem;
+    font-weight: 500;
+    color: #1a3c6e;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background: linear-gradient(135deg, #1a3c6e, #2980b9);
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* ── Expanders ───────────────────────────────────────────── */
+.streamlit-expanderHeader {
+    background: #f0f4ff !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    color: #1a3c6e !important;
+    border: 1px solid #d0e0f7 !important;
+    padding: 0.8rem 1rem !important;
+}
+
+.streamlit-expanderContent {
+    background: #ffffff !important;
+    border: 1px solid #e8f0fe !important;
+    border-top: none !important;
+    border-radius: 0 0 10px 10px !important;
+    padding: 1rem !important;
+}
+
+/* ── File uploader ───────────────────────────────────────── */
+[data-testid="stFileUploadDropzone"] {
+    background: linear-gradient(135deg, #f0f4ff, #fafbff) !important;
+    border: 2px dashed #2980b9 !important;
+    border-radius: 14px !important;
+    transition: all 0.2s ease !important;
+}
+
+[data-testid="stFileUploadDropzone"]:hover {
+    border-color: #1a3c6e !important;
+    background: #e8f0fe !important;
+}
+
+/* ── Confidence badge ────────────────────────────────────── */
+.confidence-badge {
+    display: inline-block;
+    color: #ffffff;
+    padding: 0.45rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 0.8rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    letter-spacing: 0.3px;
+}
+
+/* ── Empty state ─────────────────────────────────────────── */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #f0f4ff, #fafbff);
+    border-radius: 20px;
+    border: 2px dashed #d0e0f7;
+    margin: 2rem 0;
+}
+
+.empty-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    opacity: 0.7;
+}
+
+.empty-state h3 {
+    color: #1a3c6e;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+    color: #7f8c9e;
+    font-size: 1rem;
+}
+
+/* ── Dataframe ───────────────────────────────────────────── */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(26, 60, 110, 0.08);
+}
+
+/* ── Alerts ──────────────────────────────────────────────── */
+.stAlert {
+    border-radius: 10px !important;
+}
+
+/* ── Text areas ──────────────────────────────────────────── */
+.stTextArea textarea {
+    font-family: 'Courier New', monospace !important;
+    font-size: 0.88rem !important;
+    background: #f8fafe !important;
+    border-radius: 8px !important;
+    border: 1px solid #d0e0f7 !important;
+    color: #2c3e50 !important;
+}
+
+/* ── Code blocks ─────────────────────────────────────────── */
+.stCode {
+    border-radius: 10px !important;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1a3c6e 0%, #2c5f8a 100%) !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] p {
+    color: #d4e6f8 !important;
+}
+
+[data-testid="stSidebar"] h2 {
+    color: #ffffff !important;
+    font-size: 1.1rem !important;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.8rem;
+}
+
+[data-testid="stSidebar"] .stSlider [data-testid="stTickBarMin"],
+[data-testid="stSidebar"] .stSlider [data-testid="stTickBarMax"] {
+    color: #a0c4e8 !important;
+}
+
+/* ── Footer ──────────────────────────────────────────────── */
+.footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(120deg, #f0f4ff, #fafbff);
+    border-radius: 12px;
+    border: 1px solid #e8f0fe;
+    margin-top: 1rem;
+}
+
+.footer p {
+    color: #7f8c9e;
+    font-size: 0.85rem;
+    margin: 0.2rem 0;
+}
+
+.footer strong {
+    color: #1a3c6e;
+}
+
+/* ── Spinner ─────────────────────────────────────────────── */
+[data-testid="stSpinner"] > div {
+    border-top-color: #2980b9 !important;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f4ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2980b9;
+    border-radius: 3px;
+}
